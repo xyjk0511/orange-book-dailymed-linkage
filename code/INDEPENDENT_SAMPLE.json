@@ -1,0 +1,141 @@
+{
+  "description": "Pre-fixed independent source-field cross-check sample (locked BEFORE code freeze and full rebuild). Covers known cross-strength counterexamples, modern/legacy schemas, P1 sibling <subjectOf> nodes, multiple dosage forms, strength bases (ACTIB/ACTIM/ACTIR/LEGACY), concentration/unit-dose expressions, combo products, kits, completed marketing, C73605 authorized generic, and missing approval.",
+  "samples": [
+    {
+      "id": "counterexample_cyclosporine_50mg",
+      "category": "known_counterexample_cross_strength",
+      "part": 5,
+      "inner": "prescription/20260711_5e5926a7-1de0-4b54-a5c0-286b6200ff82.zip",
+      "setid": "5e5926a7-1de0-4b54-a5c0-286b6200ff82",
+      "note": "NDA050625 25mg/100mg capsules + NDA050573 50mg/mL injection; known cross-strength counterexample for OB N-050625-003 (50MG)"
+    },
+    {
+      "id": "counterexample_bupropion_300mg",
+      "category": "known_counterexample_cross_strength",
+      "part": 1,
+      "inner": "prescription/20150414_653cf774-2996-4bc2-b88f-8b4b0eb2e08c.zip",
+      "setid": "653cf774-2996-4bc2-b88f-8b4b0eb2e08c",
+      "note": "ANDA202189 150mg ER tablet; known cross-strength counterexample for OB A-202189-002 (300MG)"
+    },
+    {
+      "id": "counterexample_metoprolol_50_100mg",
+      "category": "known_counterexample_cross_strength",
+      "part": 2,
+      "inner": "prescription/20240224_ac4ac150-d3e6-4bd1-8a4a-7d63fade3e49.zip",
+      "setid": "ac4ac150-d3e6-4bd1-8a4a-7d63fade3e49",
+      "note": "ANDA077739 37.5mg and 75mg film-coated tablets; known cross-strength counterexample for OB A-077739-002 (50MG) and A-077739-003 (100MG)"
+    },
+    {
+      "id": "legacy_single_tablet",
+      "category": "legacy_schema_single",
+      "part": 1,
+      "inner": "prescription/20060131_ABD6ECF0-DC8E-41DE-89F2-1E36ED9D6535.zip",
+      "setid": "abd6ecf0-dc8e-41de-89f2-1e36ed9d6535",
+      "note": "Legacy manufacturedMedicine single-ingredient tablet lacking approval/marketingAct"
+    },
+    {
+      "id": "legacy_multi_solution",
+      "category": "legacy_schema_multi",
+      "part": 1,
+      "inner": "prescription/20080313_7218af16-9378-472a-a033-4c9f9d5524db.zip",
+      "setid": "7218af16-9378-472a-a033-4c9f9d5524db",
+      "note": "Legacy manufacturedMedicine multi-ingredient ophthalmic solution (mg/mL)"
+    },
+    {
+      "id": "p1_sibling_approval",
+      "category": "p1_sibling_subjectOf_approval",
+      "part": 1,
+      "inner": "prescription/20091124_2d948600-35d8-4490-983b-918bdce488c8.zip",
+      "setid": "2d948600-35d8-4490-983b-918bdce488c8",
+      "note": "Modern ANDA076640 ER film-coated tablet where <approval> is in a non-first sibling <subjectOf>"
+    },
+    {
+      "id": "p1_completed_marketing",
+      "category": "p1_p5_completed_marketing",
+      "part": 1,
+      "inner": "prescription/20130315_91fa852c-b43d-4a55-983b-74aa6827125d.zip",
+      "setid": "91fa852c-b43d-4a55-983b-74aa6827125d",
+      "note": "Modern NDA009218 tablet with statusCode='completed' in sibling <subjectOf>/<marketingAct>"
+    },
+    {
+      "id": "modern_tablet_actib_anda",
+      "category": "modern_tablet_actib",
+      "part": 1,
+      "inner": "prescription/20100407_59b1b2cc-73ce-49cf-a87a-05a2d6428be5.zip",
+      "setid": "59b1b2cc-73ce-49cf-a87a-05a2d6428be5",
+      "note": "Modern ANDA040161 oral tablet with ACTIB strength basis"
+    },
+    {
+      "id": "modern_tablet_actim_anda",
+      "category": "modern_tablet_actim",
+      "part": 1,
+      "inner": "prescription/20100401_c32059ed-73cd-4a2c-9690-276e7068041e.zip",
+      "setid": "c32059ed-73cd-4a2c-9690-276e7068041e",
+      "note": "Modern ANDA078500 oral tablet with ACTIM (moiety) strength basis"
+    },
+    {
+      "id": "modern_capsule_actir_anda",
+      "category": "modern_capsule_actir",
+      "part": 1,
+      "inner": "prescription/20110609_be1723df-6677-4670-89f7-721578897380.zip",
+      "setid": "be1723df-6677-4670-89f7-721578897380",
+      "note": "Modern ANDA040156 oral capsule with ACTIR (reference substance) strength basis"
+    },
+    {
+      "id": "modern_combo_anda",
+      "category": "modern_combo_ordered",
+      "part": 1,
+      "inner": "prescription/20090701_89245260-c470-4a4c-8ef6-12598dc28e4c.zip",
+      "setid": "89245260-c470-4a4c-8ef6-12598dc28e4c",
+      "note": "Modern ANDA079009 multi-ingredient oral tablet (ordered ingredient-strength pairing)"
+    },
+    {
+      "id": "modern_suspension_5ml",
+      "category": "modern_concentration_per_5ml",
+      "part": 1,
+      "inner": "prescription/20090922_2b388b1e-cd59-42de-ba72-858485b070b7.zip",
+      "setid": "2b388b1e-cd59-42de-ba72-858485b070b7",
+      "note": "Modern ANDA065444 oral suspension with per-5mL concentration denominator"
+    },
+    {
+      "id": "modern_ointment_per_g",
+      "category": "modern_semisolid_per_g",
+      "part": 1,
+      "inner": "prescription/20100517_e76c3a5a-d417-473b-ab9a-165d9d9963c6.zip",
+      "setid": "e76c3a5a-d417-473b-ab9a-165d9d9963c6",
+      "note": "Modern ANDA062166 multi-ingredient ophthalmic ointment with per-1g denominator"
+    },
+    {
+      "id": "modern_er_capsule",
+      "category": "modern_er_capsule",
+      "part": 1,
+      "inner": "prescription/20100802_0c0a180b-f4f4-4122-9e29-ac7160a9f519.zip",
+      "setid": "0c0a180b-f4f4-4122-9e29-ac7160a9f519",
+      "note": "Modern ANDA075604 extended-release capsule"
+    },
+    {
+      "id": "modern_nda_ref_film_coated",
+      "category": "modern_nda_reference",
+      "part": 1,
+      "inner": "prescription/20100226_7d74dfa6-0468-43ad-ad7f-dd90d9ae7706.zip",
+      "setid": "7d74dfa6-0468-43ad-ad7f-dd90d9ae7706",
+      "note": "Modern NDA021085 film-coated tablet reference (C73594)"
+    },
+    {
+      "id": "modern_ag_c73605",
+      "category": "p5_authorized_generic_c73605",
+      "part": 1,
+      "inner": "prescription/20110404_499051ac-ffaf-4db4-be45-a409bd54991f.zip",
+      "setid": "499051ac-ffaf-4db4-be45-a409bd54991f",
+      "note": "Modern NDA011839 authorized generic (C73605) — must fail ref_category_ok (not hidden in Tier A)"
+    },
+    {
+      "id": "modern_kit_unapproved",
+      "category": "modern_kit_and_no_appl_ext",
+      "part": 1,
+      "inner": "prescription/20100719_ca38d5da-07f9-4b37-b69f-bc501a197914.zip",
+      "setid": "ca38d5da-07f9-4b37-b69f-bc501a197914",
+      "note": "Modern kit with has_parts=true, C73627, no approval extension"
+    }
+  ]
+}

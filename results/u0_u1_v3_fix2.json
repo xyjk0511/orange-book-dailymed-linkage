@@ -1,0 +1,45 @@
+{
+  "f_definition": "exact_v2_nfkc_upper_ws(Ingredient, DF;Route, Strength)",
+  "n_ob_unique_products": 48990,
+  "n_rld_all": 7865,
+  "n_rld_nda": 7616,
+  "n_rld_anda": 249,
+  "n_anda_rx": 20135,
+  "n_anda_discn_excluded_p4": 17358,
+  "n_anda_otc_excluded": 575,
+  "n_u0_rx_anda_complete_f": 20135,
+  "n_u0_incomplete_f_excluded": 0,
+  "exclusions_from_u0": {
+    "no_rld_match": 7236,
+    "multi_rld_match": 1464,
+    "out_of_scope_rld_appl_type": 621,
+    "out_of_scope_rld_appl_type_detail": {
+      "A:RX": 549,
+      "A:DISCN": 72
+    },
+    "out_of_scope_rld_type": 76,
+    "out_of_scope_rld_type_detail": {
+      "OTC": 76
+    }
+  },
+  "U1": 10738,
+  "E0": 9671,
+  "E1": 1067,
+  "identities": {
+    "u0_eq_rx_anda_minus_incomplete_f": true,
+    "u0_partition_conserved": true,
+    "u1_eq_e0_plus_e1": true,
+    "all_u1_targets_are_rx_anda": true,
+    "all_e0_refs_are_rx_nda": true,
+    "all_e1_refs_are_discn_nda": true,
+    "zero_otc_refs_in_u1": true
+  },
+  "all_identities_pass": true,
+  "ob_validation": {
+    "raw_rows": 48990,
+    "exact_dups": 0,
+    "invalid_rows": [],
+    "ob_sha256": "02274827ecc0e63ae63cc0cfec9e755bcd947c144b2b7b4e66fe585db139cfa0"
+  },
+  "u1_keys_sha256": "adbbf9e9e03ce1966543647a42b4f09fd7192dfa2af767411d909d85b656dbbc"
+}

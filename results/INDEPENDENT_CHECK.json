@@ -1,0 +1,339 @@
+{
+  "method_note": "Single-author independent-implementation cross-check / source-field verification (zero imports from production parser; zero safety/outcome content accessed).",
+  "sample_file_sha256": "3fc4567dd5d94dfd9423433255c05ea9899b3b07495757a68f942a3242bc7181",
+  "n_samples_checked": 17,
+  "n_census_exact_matches": 17,
+  "n_ledger_sample_rows_checked": 0,
+  "n_ledger_sample_exact_matches": 0,
+  "all_counterexamples_blocked": true,
+  "overall_pass": true,
+  "census_mismatches": [],
+  "ledger_mismatches": [],
+  "counterexample_checks": [
+    {
+      "spec": {
+        "role": "R",
+        "ob_key": [
+          "N",
+          "050625",
+          "003"
+        ],
+        "setid": "5e5926a7-1de0-4b54-a5c0-286b6200ff82",
+        "desc": "Cyclosporine 50MG ref matched to 25mg/100mg-only SPL"
+      },
+      "found_in_u1": true,
+      "la_with_forbidden_setid": false,
+      "observed_rows": [
+        {
+          "target_key": [
+            "A",
+            "065110",
+            "001"
+          ],
+          "ref_key": [
+            "N",
+            "050625",
+            "003"
+          ],
+          "LA": false,
+          "p2_status": "MISMATCH",
+          "sel_setid": null
+        },
+        {
+          "target_key": [
+            "A",
+            "210721",
+            "002"
+          ],
+          "ref_key": [
+            "N",
+            "050625",
+            "003"
+          ],
+          "LA": false,
+          "p2_status": "MISMATCH",
+          "sel_setid": null
+        },
+        {
+          "target_key": [
+            "A",
+            "216046",
+            "002"
+          ],
+          "ref_key": [
+            "N",
+            "050625",
+            "003"
+          ],
+          "LA": false,
+          "p2_status": "MISMATCH",
+          "sel_setid": null
+        },
+        {
+          "target_key": [
+            "A",
+            "219652",
+            "002"
+          ],
+          "ref_key": [
+            "N",
+            "050625",
+            "003"
+          ],
+          "LA": false,
+          "p2_status": "MISMATCH",
+          "sel_setid": null
+        }
+      ]
+    },
+    {
+      "spec": {
+        "role": "T",
+        "ob_key": [
+          "A",
+          "202189",
+          "002"
+        ],
+        "setid": "653cf774-2996-4bc2-b88f-8b4b0eb2e08c",
+        "desc": "Bupropion HCl 300MG target matched to 150mg-only SPL"
+      },
+      "found_in_u1": true,
+      "la_with_forbidden_setid": false,
+      "observed_rows": [
+        {
+          "target_key": [
+            "A",
+            "202189",
+            "002"
+          ],
+          "ref_key": [
+            "N",
+            "021515",
+            "002"
+          ],
+          "LA": false,
+          "p2_status": "MISMATCH",
+          "sel_setid": null
+        }
+      ]
+    },
+    {
+      "spec": {
+        "role": "T",
+        "ob_key": [
+          "A",
+          "077739",
+          "002"
+        ],
+        "setid": "ac4ac150-d3e6-4bd1-8a4a-7d63fade3e49",
+        "desc": "Metoprolol Tartrate 50MG target matched to 37.5mg/75mg-only SPL"
+      },
+      "found_in_u1": true,
+      "la_with_forbidden_setid": false,
+      "observed_rows": [
+        {
+          "target_key": [
+            "A",
+            "077739",
+            "002"
+          ],
+          "ref_key": [
+            "N",
+            "017963",
+            "001"
+          ],
+          "LA": true,
+          "p2_status": "PASS",
+          "sel_setid": "2b705cb6-cb75-4c2a-907a-4bd45d18bc2c"
+        }
+      ]
+    },
+    {
+      "spec": {
+        "role": "T",
+        "ob_key": [
+          "A",
+          "077739",
+          "003"
+        ],
+        "setid": "ac4ac150-d3e6-4bd1-8a4a-7d63fade3e49",
+        "desc": "Metoprolol Tartrate 100MG target matched to 37.5mg/75mg-only SPL"
+      },
+      "found_in_u1": true,
+      "la_with_forbidden_setid": false,
+      "observed_rows": [
+        {
+          "target_key": [
+            "A",
+            "077739",
+            "003"
+          ],
+          "ref_key": [
+            "N",
+            "017963",
+            "002"
+          ],
+          "LA": true,
+          "p2_status": "PASS",
+          "sel_setid": "2b705cb6-cb75-4c2a-907a-4bd45d18bc2c"
+        }
+      ]
+    }
+  ],
+  "census_checks": [
+    {
+      "sample_id": "counterexample_cyclosporine_50mg",
+      "category": "known_counterexample_cross_strength",
+      "setid": "5e5926a7-1de0-4b54-a5c0-286b6200ff82",
+      "xml_sha256": "e6e06c366899fecca55f22bbb9cf12c205d6c70385fa49a56ee89fdc85217072",
+      "n_products": 3,
+      "match": true,
+      "diffs": []
+    },
+    {
+      "sample_id": "counterexample_bupropion_300mg",
+      "category": "known_counterexample_cross_strength",
+      "setid": "653cf774-2996-4bc2-b88f-8b4b0eb2e08c",
+      "xml_sha256": "180a1fb530a9431cada652320233bfb1c83fdca45271a4e7142ee56266e13ef8",
+      "n_products": 1,
+      "match": true,
+      "diffs": []
+    },
+    {
+      "sample_id": "counterexample_metoprolol_50_100mg",
+      "category": "known_counterexample_cross_strength",
+      "setid": "ac4ac150-d3e6-4bd1-8a4a-7d63fade3e49",
+      "xml_sha256": "f90203dd63641333e16aefa2773fae2b7bc2e78a53e32f214d8ddf39d349464a",
+      "n_products": 2,
+      "match": true,
+      "diffs": []
+    },
+    {
+      "sample_id": "legacy_single_tablet",
+      "category": "legacy_schema_single",
+      "setid": "abd6ecf0-dc8e-41de-89f2-1e36ed9d6535",
+      "xml_sha256": "5f6e4df3f8aef0b6411635622b26edc732bba2464dfe95f2eaa020626d95d2d7",
+      "n_products": 3,
+      "match": true,
+      "diffs": []
+    },
+    {
+      "sample_id": "legacy_multi_solution",
+      "category": "legacy_schema_multi",
+      "setid": "7218af16-9378-472a-a033-4c9f9d5524db",
+      "xml_sha256": "89d73fd4f77f4fc09f20e00ffd6fefc74978b0f8e9429dc4e11d763cd898dc05",
+      "n_products": 2,
+      "match": true,
+      "diffs": []
+    },
+    {
+      "sample_id": "p1_sibling_approval",
+      "category": "p1_sibling_subjectOf_approval",
+      "setid": "2d948600-35d8-4490-983b-918bdce488c8",
+      "xml_sha256": "3579d90f6a850a400593404488ba99d3271e614669e3bb3b14a8b5ad68097e79",
+      "n_products": 2,
+      "match": true,
+      "diffs": []
+    },
+    {
+      "sample_id": "p1_completed_marketing",
+      "category": "p1_p5_completed_marketing",
+      "setid": "91fa852c-b43d-4a55-983b-74aa6827125d",
+      "xml_sha256": "ac3324fdb5afdb7488bf2c757234dc89a3db38ed765873cd5293312158c94cb9",
+      "n_products": 9,
+      "match": true,
+      "diffs": []
+    },
+    {
+      "sample_id": "modern_tablet_actib_anda",
+      "category": "modern_tablet_actib",
+      "setid": "59b1b2cc-73ce-49cf-a87a-05a2d6428be5",
+      "xml_sha256": "57be0ace1e862a2693d486852de80ebc14c9fbc511f117efc3169cc8163aab83",
+      "n_products": 1,
+      "match": true,
+      "diffs": []
+    },
+    {
+      "sample_id": "modern_tablet_actim_anda",
+      "category": "modern_tablet_actim",
+      "setid": "c32059ed-73cd-4a2c-9690-276e7068041e",
+      "xml_sha256": "1ae53891cafbc6b58975051ef51f48e74fa8f5f2d85a44d31bda326113fc267e",
+      "n_products": 1,
+      "match": true,
+      "diffs": []
+    },
+    {
+      "sample_id": "modern_capsule_actir_anda",
+      "category": "modern_capsule_actir",
+      "setid": "be1723df-6677-4670-89f7-721578897380",
+      "xml_sha256": "be50efacf13f079f0fbe8e2e45369e707994999ec51c948bda1c04de9cac1964",
+      "n_products": 1,
+      "match": true,
+      "diffs": []
+    },
+    {
+      "sample_id": "modern_combo_anda",
+      "category": "modern_combo_ordered",
+      "setid": "89245260-c470-4a4c-8ef6-12598dc28e4c",
+      "xml_sha256": "21d9d04402571597d8850dfb89bd875d1c65a19ef652be6ad630a17659df62e4",
+      "n_products": 3,
+      "match": true,
+      "diffs": []
+    },
+    {
+      "sample_id": "modern_suspension_5ml",
+      "category": "modern_concentration_per_5ml",
+      "setid": "2b388b1e-cd59-42de-ba72-858485b070b7",
+      "xml_sha256": "c47c112a90eb5c2874bafd1796f135230d78ec2fa489e15051d32211f990451c",
+      "n_products": 2,
+      "match": true,
+      "diffs": []
+    },
+    {
+      "sample_id": "modern_ointment_per_g",
+      "category": "modern_semisolid_per_g",
+      "setid": "e76c3a5a-d417-473b-ab9a-165d9d9963c6",
+      "xml_sha256": "a83d48d60df8529181e2bddbf82644d597a1d83eeec6049fa49622b913e538c8",
+      "n_products": 1,
+      "match": true,
+      "diffs": []
+    },
+    {
+      "sample_id": "modern_er_capsule",
+      "category": "modern_er_capsule",
+      "setid": "0c0a180b-f4f4-4122-9e29-ac7160a9f519",
+      "xml_sha256": "57c7e5fa971eed95f0fdffa22810c1340527cdd25d12a0cb74fd2962cb9b9966",
+      "n_products": 1,
+      "match": true,
+      "diffs": []
+    },
+    {
+      "sample_id": "modern_nda_ref_film_coated",
+      "category": "modern_nda_reference",
+      "setid": "7d74dfa6-0468-43ad-ad7f-dd90d9ae7706",
+      "xml_sha256": "672a5282be970aff11728089456c63f85955734903bb133dca63234a4c48fc8b",
+      "n_products": 1,
+      "match": true,
+      "diffs": []
+    },
+    {
+      "sample_id": "modern_ag_c73605",
+      "category": "p5_authorized_generic_c73605",
+      "setid": "499051ac-ffaf-4db4-be45-a409bd54991f",
+      "xml_sha256": "dae5ddfc0adade5f25249bae664f0c9ce64c28d15d0b6495c987adc51715c223",
+      "n_products": 3,
+      "match": true,
+      "diffs": []
+    },
+    {
+      "sample_id": "modern_kit_unapproved",
+      "category": "modern_kit_and_no_appl_ext",
+      "setid": "ca38d5da-07f9-4b37-b69f-bc501a197914",
+      "xml_sha256": "b4623050782cb2a1ee9f89a069c1b5c6f05f5a9a129bae33ca099aac14df93fd",
+      "n_products": 1,
+      "match": true,
+      "diffs": []
+    }
+  ],
+  "ledger_sample_checks": []
+}

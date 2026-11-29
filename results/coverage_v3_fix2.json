@@ -1,0 +1,223 @@
+{
+  "E0": {
+    "U": 9671,
+    "N_LA": 580,
+    "coverage_pct": 5.997,
+    "target_tierA": 7998,
+    "ref_tierA": 9116,
+    "both_tierA": 7570,
+    "target_only": 428,
+    "ref_only": 1546,
+    "neither": 127,
+    "target_tierA_pct": 82.701,
+    "ref_tierA_pct": 94.261,
+    "both_tierA_pct": 78.275,
+    "LA_ingredients": 97,
+    "LA_target_applicants": 62,
+    "p2_status_target": {
+      "PASS": 5155,
+      "not_evaluated": 1673,
+      "UNRESOLVED": 1580,
+      "MISMATCH": 1253,
+      "CONFLICT": 10
+    },
+    "p2_status_ref": {
+      "PASS": 5158,
+      "UNRESOLVED": 2544,
+      "MISMATCH": 1363,
+      "not_evaluated": 555,
+      "CONFLICT": 51
+    },
+    "cat_status_target": {
+      "PASS": 7998,
+      "not_evaluated": 1673
+    },
+    "cat_status_ref": {
+      "PASS": 8737,
+      "not_evaluated": 555,
+      "FAIL": 379
+    },
+    "mkt_status_target": {
+      "PASS": 5133,
+      "not_evaluated": 4516,
+      "FAIL": 22
+    },
+    "mkt_status_ref": {
+      "not_applicable_ref_role": 4852,
+      "not_evaluated": 4805,
+      "exempt_archived_ref": 14
+    },
+    "ver_status_target": {
+      "not_evaluated": 7486,
+      "exact_version_ok": 1907,
+      "version_mismatch": 220,
+      "absent_metadata": 58
+    },
+    "ver_status_ref": {
+      "not_evaluated": 7535,
+      "exact_version_ok": 1676,
+      "version_mismatch": 460
+    },
+    "first_failure_dist": {
+      "target_appl_tierA": 1673,
+      "ref_appl_tierA": 428,
+      "target_presentation_ok": 2695,
+      "ref_presentation_ok": 874,
+      "ref_category_ok": 194,
+      "target_marketing_ok": 18,
+      "target_name_match": 2124,
+      "ref_name_match": 904,
+      "target_version_exact": 88,
+      "ref_version_exact": 93
+    },
+    "marginal_flags": {
+      "target_appl_tierA": 1673,
+      "ref_appl_tierA": 555,
+      "target_presentation_ok": 2843,
+      "ref_presentation_ok": 3958,
+      "target_category_ok": 0,
+      "ref_category_ok": 379,
+      "target_marketing_ok": 22,
+      "ref_marketing_ok": 0,
+      "target_name_match": 2948,
+      "ref_name_match": 2730,
+      "target_version_exact": 278,
+      "ref_version_exact": 460,
+      "target_retrieved": 0,
+      "ref_retrieved": 0
+    }
+  },
+  "E1": {
+    "U": 1067,
+    "N_LA": 26,
+    "coverage_pct": 2.437,
+    "target_tierA": 895,
+    "ref_tierA": 772,
+    "both_tierA": 657,
+    "target_only": 238,
+    "ref_only": 115,
+    "neither": 57,
+    "target_tierA_pct": 83.88,
+    "ref_tierA_pct": 72.352,
+    "both_tierA_pct": 61.575,
+    "LA_ingredients": 7,
+    "LA_target_applicants": 8,
+    "p2_status_target": {
+      "PASS": 650,
+      "not_evaluated": 172,
+      "UNRESOLVED": 159,
+      "MISMATCH": 86
+    },
+    "p2_status_ref": {
+      "PASS": 453,
+      "not_evaluated": 295,
+      "UNRESOLVED": 209,
+      "MISMATCH": 76,
+      "CONFLICT": 34
+    },
+    "cat_status_target": {
+      "PASS": 895,
+      "not_evaluated": 172
+    },
+    "cat_status_ref": {
+      "PASS": 758,
+      "not_evaluated": 295,
+      "FAIL": 14
+    },
+    "mkt_status_target": {
+      "PASS": 646,
+      "not_evaluated": 417,
+      "FAIL": 4
+    },
+    "mkt_status_ref": {
+      "not_evaluated": 627,
+      "not_applicable_ref_role": 386,
+      "exempt_archived_ref": 54
+    },
+    "ver_status_target": {
+      "not_evaluated": 804,
+      "exact_version_ok": 238,
+      "version_mismatch": 25
+    },
+    "ver_status_ref": {
+      "not_evaluated": 967,
+      "exact_version_ok": 88,
+      "version_mismatch": 12
+    },
+    "first_failure_dist": {
+      "target_appl_tierA": 172,
+      "ref_appl_tierA": 238,
+      "target_presentation_ok": 143,
+      "ref_presentation_ok": 147,
+      "ref_category_ok": 11,
+      "target_marketing_ok": 2,
+      "target_name_match": 205,
+      "ref_name_match": 106,
+      "target_version_exact": 9,
+      "ref_version_exact": 8
+    },
+    "marginal_flags": {
+      "target_appl_tierA": 172,
+      "ref_appl_tierA": 295,
+      "target_presentation_ok": 245,
+      "ref_presentation_ok": 319,
+      "target_category_ok": 0,
+      "ref_category_ok": 14,
+      "target_marketing_ok": 4,
+      "ref_marketing_ok": 0,
+      "target_name_match": 383,
+      "ref_name_match": 340,
+      "target_version_exact": 25,
+      "ref_version_exact": 12,
+      "target_retrieved": 0,
+      "ref_retrieved": 0
+    }
+  },
+  "F_family_coverage": {
+    "E0": {
+      "F_families": 1724,
+      "F_covered": 214,
+      "F_coverage_pct": 12.413
+    },
+    "E1": {
+      "F_families": 222,
+      "F_covered": 19,
+      "F_coverage_pct": 8.559
+    }
+  },
+  "coverage_difference_pp": -3.56,
+  "la_hash": "fb6432a227dbc349c6160b909866f370a3f03b315b90b5926de1a0845b2f25de",
+  "count_conservation_checks": {
+    "E0": {
+      "tierA_joint_sum_eq_U": true,
+      "first_failure_sum_eq_U_minus_LA": true,
+      "p2_target_sum_eq_U": true,
+      "p2_ref_sum_eq_U": true,
+      "decades_sum_eq_U": true,
+      "age_cat_sum_eq_U": true,
+      "dosage_form_sum_eq_U": true,
+      "route_sum_eq_U": true,
+      "joint_df_route_sum_eq_U": true,
+      "ver_target_sum_eq_U": true,
+      "ver_ref_sum_eq_U": true,
+      "mkt_target_sum_eq_U": true,
+      "mkt_ref_sum_eq_U": true
+    },
+    "E1": {
+      "tierA_joint_sum_eq_U": true,
+      "first_failure_sum_eq_U_minus_LA": true,
+      "p2_target_sum_eq_U": true,
+      "p2_ref_sum_eq_U": true,
+      "decades_sum_eq_U": true,
+      "age_cat_sum_eq_U": true,
+      "dosage_form_sum_eq_U": true,
+      "route_sum_eq_U": true,
+      "joint_df_route_sum_eq_U": true,
+      "ver_target_sum_eq_U": true,
+      "ver_ref_sum_eq_U": true,
+      "mkt_target_sum_eq_U": true,
+      "mkt_ref_sum_eq_U": true
+    }
+  },
+  "all_conservation_pass": true
+}

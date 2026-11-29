@@ -1,0 +1,43 @@
+{
+  "frozen_at_pst": "2026-11-29 08:06:30 PST",
+  "python_version": "3.12.10",
+  "pre_freeze_pytest": "20 passed (7 test_v3.py + 13 test_fix2.py)",
+  "files": {
+    "preseal/v3_fix2/spl_census_fix2.py": {
+      "sha256": "8759896b4ab902b75b888d3fc46939b1fc9ff7533f6a32b66c57d7c7c7ba8977",
+      "bytes": 17488
+    },
+    "preseal/v3_fix2/build_u0_u1_fix2.py": {
+      "sha256": "98c0bdfb99a9edabe32240c7be3c60ae688a0518809d65d4ff737f1539215a94",
+      "bytes": 13177
+    },
+    "preseal/v3_fix2/p2_presentation.py": {
+      "sha256": "5e979604a46c09ce03189827f85f75d21c20f0fc9943b08a27b30927fe9f44e8",
+      "bytes": 39853
+    },
+    "preseal/v3_fix2/build_la_gates_fix2.py": {
+      "sha256": "d547554564991e35a939ef19d89d23622a9a415bf04a8d4c01a48f6965a22384",
+      "bytes": 63713
+    },
+    "preseal/v3_fix2/test_fix2.py": {
+      "sha256": "02231b97fe7d47678e3c2d2d01d31514b27de080381971d0052f7056e9d6d450",
+      "bytes": 35513
+    },
+    "preseal/v3_fix2/independent_check.py": {
+      "sha256": "5c24249fdbc03f9448332bdf034624f99acc5d3926ec0e1430734bede453e1fc",
+      "bytes": 19422
+    },
+    "preseal/v3_fix2/INDEPENDENT_SAMPLE.json": {
+      "sha256": "3fc4567dd5d94dfd9423433255c05ea9899b3b07495757a68f942a3242bc7181",
+      "bytes": 6370
+    },
+    "preseal/CORRECTION_SPEC_v3fix.md": {
+      "sha256": "edf9d5d5debabe0977425b8cd44e83a2b80d1e9b752e5f91c44de2c29ed7973c",
+      "bytes": 5674
+    },
+    "FIX1_PRO_REPLY.md": {
+      "sha256": "439f5f675e2e42732845c040a0129aae123f2d3842b2c4a2ecec64095353139c",
+      "bytes": 24738
+    }
+  }
+}
